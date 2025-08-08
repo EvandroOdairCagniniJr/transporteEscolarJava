@@ -1,0 +1,9 @@
+public classs Main { new *
+BASE_INSS = S.B. - VLR_INSS
+*/
+
+public static void main(String[] args) { new*
+    Double SalarioBruto = 5000,00;
+    Double perInss = 11.5;
+    Double perIr = 27.5;
+    Double vLrInss = salarioBruto * perInss /100
